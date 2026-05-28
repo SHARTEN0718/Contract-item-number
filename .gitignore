@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build files
+build/
+release/
+dist/
+*.spec
+
+# Business / Sensitive Data
+# 排除所有報價單與合約 PDF 檔案
+01-報價客戶/
+# 排除含真實商業機密數據的對照表 Excel
+合約品號對照表.xlsx
+合約品號對照表.bak.xlsx
+
+# Local environment / IDE
+.vscode/
+.idea/
+.venv/
+venv/
+ENV/
